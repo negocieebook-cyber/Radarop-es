@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T08:45:09.540061+00:00",
+  "generated_at": "2026-12-04T10:43:13.445622+00:00",
   "mode": "premarket",
   "source": "brapi_market_snapshots",
   "tickers": [
@@ -116,7 +116,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:01.243596+00:00"
+        "coleta": "2026-12-04T10:43:06.364941+00:00"
       },
       "healthbox_score": 52,
       "rvol": 0.7228,
@@ -149,7 +149,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:01.243596+00:00",
+      "coleta": "2026-12-04T10:43:06.364941+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -2994,7 +2994,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:00.391032+00:00"
+        "coleta": "2026-12-04T10:43:05.667387+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.77,
@@ -3027,7 +3027,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:00.391032+00:00",
+      "coleta": "2026-12-04T10:43:05.667387+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -5915,7 +5915,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:01.599113+00:00"
+        "coleta": "2026-12-04T10:43:06.654202+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.7178,
@@ -5948,7 +5948,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:01.599113+00:00",
+      "coleta": "2026-12-04T10:43:06.654202+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -8666,7 +8666,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:05.204358+00:00"
+        "coleta": "2026-12-04T10:43:09.608440+00:00"
       },
       "healthbox_score": 61,
       "rvol": 0.8911,
@@ -8699,7 +8699,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:05.204358+00:00",
+      "coleta": "2026-12-04T10:43:09.608440+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -83239,7 +83239,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:05.204358+00:00"
+        "coleta": "2026-12-04T10:43:09.608440+00:00"
       },
       "healthbox_score": 61,
       "rvol": 0.8911,
@@ -83272,7 +83272,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:05.204358+00:00",
+      "coleta": "2026-12-04T10:43:09.608440+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -85984,7 +85984,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T08:45:01.599113+00:00"
+        "coleta": "2026-12-04T10:43:06.654202+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.7178,
@@ -86017,7 +86017,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T08:45:01.599113+00:00",
+      "coleta": "2026-12-04T10:43:06.654202+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
