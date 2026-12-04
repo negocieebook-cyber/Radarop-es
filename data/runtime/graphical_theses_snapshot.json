@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T21:04:09.231024+00:00",
+  "generated_at": "2026-12-04T21:15:32.895131+00:00",
   "mode": "close",
   "source": "brapi_market_snapshots",
   "tickers": [
@@ -77,20 +77,20 @@
   "theses": [
     {
       "ativo": "VALE3",
-      "preco_atual": 58.4,
+      "preco_atual": 58.41,
       "direcao_tese": "altista",
-      "regiao_entrada_grafica": "entre 68.67 e 58.4, após confirmação",
+      "regiao_entrada_grafica": "entre 68.67 e 58.41, após confirmação",
       "suporte": 68.67,
       "resistencia": 81.09,
       "invalidacao": 68.67,
       "alvo": 81.09,
-      "distancia_ate_alvo": 22.69,
-      "risco_grafico": 10.27,
-      "relacao_alvo_risco": 2.2093,
+      "distancia_ate_alvo": 22.68,
+      "risco_grafico": 10.26,
+      "relacao_alvo_risco": 2.2105,
       "healthbox_usado": {
         "ativo": "VALE3",
-        "preco_atual": 58.4,
-        "variacao_diaria_percent": 1.13,
+        "preco_atual": 58.41,
+        "variacao_diaria_percent": 1.14,
         "range_diario_percent": 1.96,
         "adr_percent": 2.1298,
         "atr_percent": 2.5455,
@@ -103,8 +103,8 @@
         "tendencia": "alta",
         "suporte": 68.67,
         "resistencia": 81.09,
-        "distancia_suporte_percent": -14.96,
-        "distancia_resistencia_percent": -27.98,
+        "distancia_suporte_percent": -14.94,
+        "distancia_resistencia_percent": -27.97,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
@@ -117,7 +117,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:46.307636+00:00"
+        "coleta": "2026-12-04T21:15:21.894789+00:00"
       },
       "healthbox_score": 52,
       "rvol": 0.7228,
@@ -150,12 +150,12 @@
       "opcao_validacao": "validada_pelo_motor_real_experimental",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:46.307636+00:00",
+      "coleta": "2026-12-04T21:15:21.894789+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
       "gatilho_confirmacao": "rompimento confirmado de 81.09 com volume",
-      "distancia_ate_gatilho": 22.69,
+      "distancia_ate_gatilho": 22.68,
       "motivo_status": "preço fora da região válida ou requisitos mínimos não atendidos",
       "tipo_estrutura_sugerida": "apenas observar",
       "delta_alvo": null,
@@ -178,8 +178,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 23,
-      "distance_to_buy_trigger": 38.8527,
-      "distance_to_sell_trigger": 17.5856,
+      "distance_to_buy_trigger": 38.829,
+      "distance_to_sell_trigger": 17.5655,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "confirmação de volume",
@@ -2876,20 +2876,20 @@
     },
     {
       "ativo": "PETR4",
-      "preco_atual": 41.77,
+      "preco_atual": 41.81,
       "direcao_tese": "baixista",
-      "regiao_entrada_grafica": "entre 41.77 e 56.75, após confirmação",
+      "regiao_entrada_grafica": "entre 41.81 e 56.75, após confirmação",
       "suporte": 47.3,
       "resistencia": 56.75,
       "invalidacao": 56.75,
       "alvo": 47.3,
-      "distancia_ate_alvo": 5.53,
-      "risco_grafico": 14.98,
-      "relacao_alvo_risco": 0.3692,
+      "distancia_ate_alvo": 5.49,
+      "risco_grafico": 14.94,
+      "relacao_alvo_risco": 0.3675,
       "healthbox_usado": {
         "ativo": "PETR4",
-        "preco_atual": 41.77,
-        "variacao_diaria_percent": 0.92,
+        "preco_atual": 41.81,
+        "variacao_diaria_percent": 1.01,
         "range_diario_percent": 1.75,
         "adr_percent": 2.2187,
         "atr_percent": 2.8132,
@@ -2902,8 +2902,8 @@
         "tendencia": "baixa",
         "suporte": 47.3,
         "resistencia": 56.75,
-        "distancia_suporte_percent": -11.69,
-        "distancia_resistencia_percent": -26.4,
+        "distancia_suporte_percent": -11.61,
+        "distancia_resistencia_percent": -26.33,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
@@ -2915,7 +2915,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:45.127450+00:00"
+        "coleta": "2026-12-04T21:15:21.619234+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.77,
@@ -2948,12 +2948,12 @@
       "opcao_validacao": "validada_pelo_motor_real_experimental",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:45.127450+00:00",
+      "coleta": "2026-12-04T21:15:21.619234+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
       "gatilho_confirmacao": "rompimento confirmado de 47.3 com volume",
-      "distancia_ate_gatilho": 5.53,
+      "distancia_ate_gatilho": 5.49,
       "motivo_status": "preço fora da região válida ou requisitos mínimos não atendidos",
       "tipo_estrutura_sugerida": "apenas observar",
       "delta_alvo": null,
@@ -2979,8 +2979,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 0,
-      "distance_to_buy_trigger": 35.8631,
-      "distance_to_sell_trigger": 13.2392,
+      "distance_to_buy_trigger": 35.7331,
+      "distance_to_sell_trigger": 13.1308,
       "direcao_provavel": "baixista",
       "what_needs_to_happen": [
         "confirmação de volume",
@@ -5717,7 +5717,7 @@
     },
     {
       "ativo": "ITUB4",
-      "preco_atual": 40.74,
+      "preco_atual": 40.8,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
       "suporte": 41.2,
@@ -5729,8 +5729,8 @@
       "relacao_alvo_risco": null,
       "healthbox_usado": {
         "ativo": "ITUB4",
-        "preco_atual": 40.74,
-        "variacao_diaria_percent": 0.22,
+        "preco_atual": 40.8,
+        "variacao_diaria_percent": 0.37,
         "range_diario_percent": 1.73,
         "adr_percent": 2.0711,
         "atr_percent": 2.4225,
@@ -5743,8 +5743,8 @@
         "tendencia": "lateral",
         "suporte": 41.2,
         "resistencia": 50.68,
-        "distancia_suporte_percent": -1.12,
-        "distancia_resistencia_percent": -19.61,
+        "distancia_suporte_percent": -0.97,
+        "distancia_resistencia_percent": -19.49,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
@@ -5756,7 +5756,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:47.052580+00:00"
+        "coleta": "2026-12-04T21:15:22.217970+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.7178,
@@ -5789,7 +5789,7 @@
       "opcao_validacao": "validada_pelo_motor_real_experimental",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:47.052580+00:00",
+      "coleta": "2026-12-04T21:15:22.217970+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -5816,8 +5816,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 21,
-      "distance_to_buy_trigger": 24.3986,
-      "distance_to_sell_trigger": 1.1291,
+      "distance_to_buy_trigger": 24.2157,
+      "distance_to_sell_trigger": 0.9804,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "confirmação de volume",
@@ -8392,7 +8392,7 @@
     },
     {
       "ativo": "MGLU3",
-      "preco_atual": 9.81,
+      "preco_atual": 9.91,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
       "suporte": 5.41,
@@ -8404,8 +8404,8 @@
       "relacao_alvo_risco": null,
       "healthbox_usado": {
         "ativo": "MGLU3",
-        "preco_atual": 9.81,
-        "variacao_diaria_percent": -1.11,
+        "preco_atual": 9.91,
+        "variacao_diaria_percent": -0.1,
         "range_diario_percent": 6.79,
         "adr_percent": 5.8517,
         "atr_percent": 7.6329,
@@ -8418,8 +8418,8 @@
         "tendencia": "lateral",
         "suporte": 5.41,
         "resistencia": 9.79,
-        "distancia_suporte_percent": 81.33,
-        "distancia_resistencia_percent": 0.2,
+        "distancia_suporte_percent": 83.18,
+        "distancia_resistencia_percent": 1.23,
         "volatilidade_implicita": null,
         "status_geral": "saudável no cenário mockado",
         "alertas": [
@@ -8431,7 +8431,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:53.114695+00:00"
+        "coleta": "2026-12-04T21:15:23.806193+00:00"
       },
       "healthbox_score": 61,
       "rvol": 0.8911,
@@ -8464,7 +8464,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:53.114695+00:00",
+      "coleta": "2026-12-04T21:15:23.806193+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -8486,8 +8486,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 27,
-      "distance_to_buy_trigger": 0.2039,
-      "distance_to_sell_trigger": 44.8522,
+      "distance_to_buy_trigger": 1.2109,
+      "distance_to_sell_trigger": 45.4087,
       "direcao_provavel": "baixista",
       "what_needs_to_happen": [
         "resolver: preço fora da faixa suporte/resistência"
@@ -82719,7 +82719,7 @@
   "near_setups": [
     {
       "ativo": "MGLU3",
-      "preco_atual": 9.81,
+      "preco_atual": 9.91,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
       "suporte": 5.41,
@@ -82731,8 +82731,8 @@
       "relacao_alvo_risco": null,
       "healthbox_usado": {
         "ativo": "MGLU3",
-        "preco_atual": 9.81,
-        "variacao_diaria_percent": -1.11,
+        "preco_atual": 9.91,
+        "variacao_diaria_percent": -0.1,
         "range_diario_percent": 6.79,
         "adr_percent": 5.8517,
         "atr_percent": 7.6329,
@@ -82745,8 +82745,8 @@
         "tendencia": "lateral",
         "suporte": 5.41,
         "resistencia": 9.79,
-        "distancia_suporte_percent": 81.33,
-        "distancia_resistencia_percent": 0.2,
+        "distancia_suporte_percent": 83.18,
+        "distancia_resistencia_percent": 1.23,
         "volatilidade_implicita": null,
         "status_geral": "saudável no cenário mockado",
         "alertas": [
@@ -82758,7 +82758,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:53.114695+00:00"
+        "coleta": "2026-12-04T21:15:23.806193+00:00"
       },
       "healthbox_score": 61,
       "rvol": 0.8911,
@@ -82791,7 +82791,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:53.114695+00:00",
+      "coleta": "2026-12-04T21:15:23.806193+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -82813,8 +82813,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 27,
-      "distance_to_buy_trigger": 0.2039,
-      "distance_to_sell_trigger": 44.8522,
+      "distance_to_buy_trigger": 1.2109,
+      "distance_to_sell_trigger": 45.4087,
       "direcao_provavel": "baixista",
       "what_needs_to_happen": [
         "resolver: preço fora da faixa suporte/resistência"
@@ -85464,7 +85464,7 @@
     },
     {
       "ativo": "ITUB4",
-      "preco_atual": 40.74,
+      "preco_atual": 40.8,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
       "suporte": 41.2,
@@ -85476,8 +85476,8 @@
       "relacao_alvo_risco": null,
       "healthbox_usado": {
         "ativo": "ITUB4",
-        "preco_atual": 40.74,
-        "variacao_diaria_percent": 0.22,
+        "preco_atual": 40.8,
+        "variacao_diaria_percent": 0.37,
         "range_diario_percent": 1.73,
         "adr_percent": 2.0711,
         "atr_percent": 2.4225,
@@ -85490,8 +85490,8 @@
         "tendencia": "lateral",
         "suporte": 41.2,
         "resistencia": 50.68,
-        "distancia_suporte_percent": -1.12,
-        "distancia_resistencia_percent": -19.61,
+        "distancia_suporte_percent": -0.97,
+        "distancia_resistencia_percent": -19.49,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
@@ -85503,7 +85503,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-04T21:03:47.052580+00:00"
+        "coleta": "2026-12-04T21:15:22.217970+00:00"
       },
       "healthbox_score": 67,
       "rvol": 0.7178,
@@ -85536,7 +85536,7 @@
       "opcao_validacao": "validada_pelo_motor_real_experimental",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-04T21:03:47.052580+00:00",
+      "coleta": "2026-12-04T21:15:22.217970+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -85563,8 +85563,8 @@
         "Bulkowski inconclusivo"
       ],
       "near_setup_score": 21,
-      "distance_to_buy_trigger": 24.3986,
-      "distance_to_sell_trigger": 1.1291,
+      "distance_to_buy_trigger": 24.2157,
+      "distance_to_sell_trigger": 0.9804,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "confirmação de volume",
