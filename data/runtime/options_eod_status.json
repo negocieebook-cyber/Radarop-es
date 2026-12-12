@@ -3,8 +3,8 @@
     "success": true,
     "completed": true,
     "mode": "close",
-    "started_at": "2026-12-11T12:09:16.887494+00:00",
-    "finished_at": "2026-12-11T12:09:24.350205+00:00",
+    "started_at": "2026-12-12T12:22:34.167660+00:00",
+    "finished_at": "2026-12-12T12:22:40.955524+00:00",
     "total_underlyings": 7,
     "available_count": 7,
     "unavailable_count": 0,
@@ -42,13 +42,13 @@
       "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/B3SA3.json"
     ],
     "history_files": [
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/PETR4/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/VALE3/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/ITUB4/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BOVA11/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBAS3/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBDC4/2026-12-11.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/B3SA3/2026-12-11.json"
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/PETR4/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/VALE3/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/ITUB4/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BOVA11/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBAS3/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBDC4/2026-12-12.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/B3SA3/2026-12-12.json"
     ],
     "status": "disponível",
     "source": "opcoes_net_br",
@@ -71,8 +71,8 @@
       "fonte": "opcoes_net_br",
       "tipo_dado": "coletado",
       "status_dado": "atualizado",
-      "coleta": "2026-12-11T12:09:23.761523+00:00",
-      "date_last_quotes_in_db": "2026-12-10",
+      "coleta": "2026-12-12T12:22:40.425140+00:00",
+      "date_last_quotes_in_db": "2026-12-11",
       "has_todays_quotes": false,
       "observacao": "Cotações da última sessão gravada no banco do site. Não é tempo real.",
       "error": null
@@ -80,7 +80,7 @@
     "min_dte": 7,
     "max_dte": 60,
     "max_expirations": 4,
-    "expirations_found": 197,
+    "expirations_found": 190,
     "expirations_selected": 28,
     "series_by_expiration": {
       "PETR4:2026-12-30": 60,
