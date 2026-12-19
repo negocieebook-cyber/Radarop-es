@@ -3,24 +3,23 @@
     "success": true,
     "completed": true,
     "mode": "close",
-    "started_at": "2026-12-18T21:20:27.494389+00:00",
-    "finished_at": "2026-12-18T21:20:36.418176+00:00",
-    "total_underlyings": 8,
-    "available_count": 8,
+    "started_at": "2026-12-19T02:23:46.935818+00:00",
+    "finished_at": "2026-12-19T02:23:53.573164+00:00",
+    "total_underlyings": 7,
+    "available_count": 7,
     "unavailable_count": 0,
     "error_count": 0,
-    "total_series": 3058,
-    "total_calls": 1529,
-    "total_puts": 1529,
+    "total_series": 2638,
+    "total_calls": 1319,
+    "total_puts": 1319,
     "underlyings": [
       "PETR4",
       "VALE3",
       "ITUB4",
       "BOVA11",
       "BBAS3",
-      "B3SA3",
-      "WEGE3",
-      "PRIO3"
+      "BBDC4",
+      "B3SA3"
     ],
     "available_underlyings": [
       "PETR4",
@@ -28,9 +27,8 @@
       "ITUB4",
       "BOVA11",
       "BBAS3",
-      "B3SA3",
-      "WEGE3",
-      "PRIO3"
+      "BBDC4",
+      "B3SA3"
     ],
     "unavailable_underlyings": [],
     "errors": [],
@@ -40,24 +38,22 @@
       "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/ITUB4.json",
       "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/BOVA11.json",
       "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/BBAS3.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/B3SA3.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/WEGE3.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/PRIO3.json"
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/BBDC4.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_snapshots/B3SA3.json"
     ],
     "history_files": [
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/PETR4/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/VALE3/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/ITUB4/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BOVA11/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBAS3/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/B3SA3/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/WEGE3/2026-12-18.json",
-      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/PRIO3/2026-12-18.json"
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/PETR4/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/VALE3/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/ITUB4/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BOVA11/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBAS3/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/BBDC4/2026-12-19.json",
+      "/home/runner/work/Radarop-es/Radarop-es/data/runtime/options_chains_history/B3SA3/2026-12-19.json"
     ],
     "status": "disponível",
     "source": "opcoes_net_br",
     "sources": {
-      "opcoes_net_br": 8
+      "opcoes_net_br": 7
     },
     "source_by_underlying": {
       "PETR4": "opcoes_net_br",
@@ -65,9 +61,8 @@
       "ITUB4": "opcoes_net_br",
       "BOVA11": "opcoes_net_br",
       "BBAS3": "opcoes_net_br",
-      "B3SA3": "opcoes_net_br",
-      "WEGE3": "opcoes_net_br",
-      "PRIO3": "opcoes_net_br"
+      "BBDC4": "opcoes_net_br",
+      "B3SA3": "opcoes_net_br"
     },
     "data_frequency": "EOD",
     "opportunity_engine_status": "MOCK / EXEMPLO",
@@ -76,17 +71,17 @@
       "fonte": "opcoes_net_br",
       "tipo_dado": "coletado",
       "status_dado": "atualizado",
-      "coleta": "2026-12-18T21:20:35.769033+00:00",
-      "date_last_quotes_in_db": "2026-12-17",
-      "has_todays_quotes": false,
+      "coleta": "2026-12-19T02:23:53.095927+00:00",
+      "date_last_quotes_in_db": "2026-12-18",
+      "has_todays_quotes": true,
       "observacao": "Cotações da última sessão gravada no banco do site. Não é tempo real.",
       "error": null
     },
     "min_dte": 7,
     "max_dte": 60,
     "max_expirations": 4,
-    "expirations_found": 206,
-    "expirations_selected": 32,
+    "expirations_found": 193,
+    "expirations_selected": 28,
     "series_by_expiration": {
       "PETR4:2027-01-08": 60,
       "PETR4:2027-01-15": 264,
@@ -108,18 +103,14 @@
       "BBAS3:2027-01-15": 204,
       "BBAS3:2027-01-22": 60,
       "BBAS3:2026-12-30": 62,
+      "BBDC4:2027-01-08": 66,
+      "BBDC4:2027-01-15": 140,
+      "BBDC4:2027-01-22": 60,
+      "BBDC4:2027-01-29": 4,
       "B3SA3:2027-01-08": 48,
       "B3SA3:2027-01-15": 136,
       "B3SA3:2027-01-22": 48,
-      "B3SA3:2026-12-30": 48,
-      "WEGE3:2027-01-08": 60,
-      "WEGE3:2027-01-15": 198,
-      "WEGE3:2027-01-22": 60,
-      "WEGE3:2026-12-30": 60,
-      "PRIO3:2027-01-08": 62,
-      "PRIO3:2027-01-15": 130,
-      "PRIO3:2027-01-22": 60,
-      "PRIO3:2026-12-30": 60
+      "B3SA3:2026-12-30": 48
     }
   }
 }
