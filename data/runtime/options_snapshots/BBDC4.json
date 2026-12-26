@@ -7,7 +7,7 @@
   "status_dado": "atualizado",
   "access_status": "disponível",
   "data_frequency": "EOD",
-  "coleta": "2026-12-25T03:15:16.720388+00:00",
+  "coleta": "2026-12-26T03:11:18.626738+00:00",
   "expiration_used": "2027-01-15",
   "expirations_used": [
     "2027-01-15",
@@ -25,7 +25,7 @@
   "chains": [
     {
       "expiration_date": "2027-01-15",
-      "vencimento_dias": 21,
+      "vencimento_dias": 20,
       "series_count": 140,
       "calls_count": 70,
       "puts_count": 70,
@@ -7626,7 +7626,7 @@
     },
     {
       "expiration_date": "2027-01-22",
-      "vencimento_dias": 28,
+      "vencimento_dias": 27,
       "series_count": 60,
       "calls_count": 30,
       "puts_count": 30,
@@ -11079,7 +11079,7 @@
     },
     {
       "expiration_date": "2027-01-29",
-      "vencimento_dias": 35,
+      "vencimento_dias": 34,
       "series_count": 44,
       "calls_count": 22,
       "puts_count": 22,
@@ -13620,7 +13620,7 @@
     },
     {
       "expiration_date": "2027-01-08",
-      "vencimento_dias": 14,
+      "vencimento_dias": 13,
       "series_count": 66,
       "calls_count": 33,
       "puts_count": 33,
