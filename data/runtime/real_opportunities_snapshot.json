@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:50:04.115235+00:00",
+  "generated_at": "2026-12-28T23:04:11.490503+00:00",
   "mode": "close",
   "source": [
     "opcoes_net_br",
@@ -44,7 +44,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -123,7 +123,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -219,7 +219,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -298,7 +298,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -394,7 +394,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -473,7 +473,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -569,7 +569,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -648,7 +648,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -744,7 +744,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -823,7 +823,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -917,7 +917,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -996,7 +996,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -1093,7 +1093,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -1172,7 +1172,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -1271,7 +1271,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -1350,7 +1350,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -1442,7 +1442,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -1521,7 +1521,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -1613,7 +1613,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -1692,7 +1692,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -1786,7 +1786,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -1865,7 +1865,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -1961,7 +1961,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2040,7 +2040,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -2136,7 +2136,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2215,7 +2215,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -2311,7 +2311,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2390,7 +2390,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -2486,7 +2486,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2565,7 +2565,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -2661,7 +2661,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2740,7 +2740,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -2836,7 +2836,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -2915,7 +2915,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3011,7 +3011,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3090,7 +3090,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3185,7 +3185,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3264,7 +3264,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3361,7 +3361,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3440,7 +3440,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3537,7 +3537,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3616,7 +3616,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3711,7 +3711,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3790,7 +3790,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -3885,7 +3885,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -3964,7 +3964,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -4060,7 +4060,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -4139,7 +4139,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -4234,7 +4234,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -4313,7 +4313,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -4408,7 +4408,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -4487,7 +4487,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -4582,7 +4582,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -4661,7 +4661,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -4753,7 +4753,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -4832,7 +4832,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -4924,7 +4924,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5003,7 +5003,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5093,7 +5093,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5172,7 +5172,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5264,7 +5264,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5343,7 +5343,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5435,7 +5435,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5514,7 +5514,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5606,7 +5606,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5685,7 +5685,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5780,7 +5780,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -5859,7 +5859,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -5950,7 +5950,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6029,7 +6029,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6122,7 +6122,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6201,7 +6201,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6292,7 +6292,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6371,7 +6371,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6462,7 +6462,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6541,7 +6541,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6632,7 +6632,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6711,7 +6711,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6802,7 +6802,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -6881,7 +6881,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.184491+00:00"
+        "coleta": "2026-12-28T23:03:51.068088+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "confirma",
@@ -6976,7 +6976,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -7056,7 +7056,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -7136,7 +7136,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:56.295035+00:00",
+      "coleta": "2026-12-28T23:04:02.012392+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -7212,7 +7212,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -7291,7 +7291,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -7386,7 +7386,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -7465,7 +7465,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -7560,7 +7560,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -7639,7 +7639,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -7734,7 +7734,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -7813,7 +7813,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -7907,7 +7907,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -7986,7 +7986,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8085,7 +8085,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -8164,7 +8164,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8258,7 +8258,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -8337,7 +8337,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8433,7 +8433,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -8512,7 +8512,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8608,7 +8608,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -8687,7 +8687,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8783,7 +8783,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -8862,7 +8862,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -8959,7 +8959,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9038,7 +9038,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -9135,7 +9135,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9214,7 +9214,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -9310,7 +9310,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9389,7 +9389,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -9486,7 +9486,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9565,7 +9565,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -9662,7 +9662,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9741,7 +9741,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -9838,7 +9838,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -9917,7 +9917,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10012,7 +10012,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10091,7 +10091,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10186,7 +10186,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10265,7 +10265,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10360,7 +10360,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10439,7 +10439,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10534,7 +10534,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10613,7 +10613,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10708,7 +10708,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10787,7 +10787,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -10882,7 +10882,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -10961,7 +10961,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11055,7 +11055,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -11134,7 +11134,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11231,7 +11231,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -11310,7 +11310,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11408,7 +11408,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -11487,7 +11487,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11580,7 +11580,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -11659,7 +11659,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11752,7 +11752,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -11831,7 +11831,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -11924,7 +11924,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -12003,7 +12003,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -12096,7 +12096,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -12175,7 +12175,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -12268,7 +12268,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -12347,7 +12347,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:47.754316+00:00"
+        "coleta": "2026-12-28T23:03:51.967043+00:00"
       },
       "healthbox_score": 62,
       "healthbox_status": "não confirma",
@@ -12444,7 +12444,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -12524,7 +12524,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -12604,7 +12604,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:57.379709+00:00",
+      "coleta": "2026-12-28T23:04:03.209472+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -12680,7 +12680,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -12759,7 +12759,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -12855,7 +12855,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -12934,7 +12934,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13030,7 +13030,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13109,7 +13109,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13205,7 +13205,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13284,7 +13284,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13380,7 +13380,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13459,7 +13459,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13555,7 +13555,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13634,7 +13634,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13730,7 +13730,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13809,7 +13809,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -13911,7 +13911,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -13990,7 +13990,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14085,7 +14085,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -14164,7 +14164,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14263,7 +14263,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -14342,7 +14342,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14444,7 +14444,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -14523,7 +14523,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14622,7 +14622,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -14701,7 +14701,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14800,7 +14800,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -14868,7 +14868,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -14974,7 +14974,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15053,7 +15053,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -15152,7 +15152,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15231,7 +15231,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -15330,7 +15330,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15409,7 +15409,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -15508,7 +15508,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15587,7 +15587,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -15684,7 +15684,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15763,7 +15763,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -15860,7 +15860,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -15939,7 +15939,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16036,7 +16036,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16115,7 +16115,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16212,7 +16212,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16291,7 +16291,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16388,7 +16388,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16467,7 +16467,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16564,7 +16564,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16643,7 +16643,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16740,7 +16740,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16819,7 +16819,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -16916,7 +16916,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -16995,7 +16995,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17092,7 +17092,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -17171,7 +17171,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17268,7 +17268,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -17347,7 +17347,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17447,7 +17447,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -17526,7 +17526,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17620,7 +17620,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -17699,7 +17699,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17793,7 +17793,7 @@
       "spread_disponivel": false,
       "campos_ausentes": [],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -17872,7 +17872,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-28T22:49:48.006612+00:00"
+        "coleta": "2026-12-28T23:03:52.565660+00:00"
       },
       "healthbox_score": 46,
       "healthbox_status": "não confirma",
@@ -17970,7 +17970,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -18050,7 +18050,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -18130,7 +18130,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:58.188779+00:00",
+      "coleta": "2026-12-28T23:04:04.238098+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -18208,7 +18208,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -18344,7 +18344,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -18480,7 +18480,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -18616,7 +18616,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -18752,7 +18752,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -18894,7 +18894,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19036,7 +19036,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19172,7 +19172,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19314,7 +19314,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19456,7 +19456,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19598,7 +19598,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19738,7 +19738,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -19878,7 +19878,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20018,7 +20018,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20158,7 +20158,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20298,7 +20298,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20437,7 +20437,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20576,7 +20576,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20715,7 +20715,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20855,7 +20855,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -20995,7 +20995,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21135,7 +21135,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21275,7 +21275,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21415,7 +21415,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21555,7 +21555,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21695,7 +21695,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21830,7 +21830,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -21970,7 +21970,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -22110,7 +22110,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -22250,7 +22250,7 @@
         "snapshot de mercado"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -22393,7 +22393,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -22473,7 +22473,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -22553,7 +22553,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.021448+00:00",
+      "coleta": "2026-12-28T23:04:05.212955+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -22636,7 +22636,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -22825,7 +22825,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23014,7 +23014,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23203,7 +23203,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23392,7 +23392,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23581,7 +23581,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23769,7 +23769,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -23962,7 +23962,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -24153,7 +24153,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -24344,7 +24344,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -24534,7 +24534,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -24724,7 +24724,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -24914,7 +24914,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -25104,7 +25104,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -25294,7 +25294,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -25484,7 +25484,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -25671,7 +25671,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -25862,7 +25862,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -26053,7 +26053,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -26243,7 +26243,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -26434,7 +26434,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -26624,7 +26624,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -26815,7 +26815,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27005,7 +27005,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27195,7 +27195,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27385,7 +27385,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27574,7 +27574,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27763,7 +27763,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -27952,7 +27952,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -28141,7 +28141,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -28326,7 +28326,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -28406,7 +28406,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -28486,7 +28486,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:49:59.991868+00:00",
+      "coleta": "2026-12-28T23:04:06.403128+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -28569,7 +28569,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -28758,7 +28758,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -28947,7 +28947,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -29136,7 +29136,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -29325,7 +29325,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -29519,7 +29519,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -29710,7 +29710,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -29901,7 +29901,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -30092,7 +30092,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -30283,7 +30283,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -30472,7 +30472,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -30661,7 +30661,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -30853,7 +30853,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31042,7 +31042,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31230,7 +31230,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31422,7 +31422,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31609,7 +31609,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31796,7 +31796,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -31983,7 +31983,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -32169,7 +32169,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -32359,7 +32359,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -32551,7 +32551,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -32743,7 +32743,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -32934,7 +32934,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -33126,7 +33126,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -33318,7 +33318,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -33510,7 +33510,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -33702,7 +33702,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -33891,7 +33891,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -34081,7 +34081,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -34268,7 +34268,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -34348,7 +34348,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -34428,7 +34428,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:00.823508+00:00",
+      "coleta": "2026-12-28T23:04:07.370100+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -34511,7 +34511,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -34705,7 +34705,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -34894,7 +34894,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -35083,7 +35083,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -35272,7 +35272,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -35459,7 +35459,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -35646,7 +35646,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -35836,7 +35836,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -36028,7 +36028,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -36220,7 +36220,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -36412,7 +36412,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -36604,7 +36604,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -36791,7 +36791,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -36871,7 +36871,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -36951,7 +36951,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:01.574672+00:00",
+      "coleta": "2026-12-28T23:04:08.353283+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -37034,7 +37034,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -37223,7 +37223,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -37412,7 +37412,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -37601,7 +37601,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -37792,7 +37792,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -37983,7 +37983,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -38174,7 +38174,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -38365,7 +38365,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -38556,7 +38556,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -38747,7 +38747,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -38938,7 +38938,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -39127,7 +39127,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -39316,7 +39316,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -39505,7 +39505,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -39692,7 +39692,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -39879,7 +39879,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -40066,7 +40066,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -40261,7 +40261,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -40453,7 +40453,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -40645,7 +40645,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -40837,7 +40837,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41029,7 +41029,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41221,7 +41221,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41411,7 +41411,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41601,7 +41601,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41791,7 +41791,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -41981,7 +41981,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -42171,7 +42171,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -42361,7 +42361,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -42551,7 +42551,7 @@
         "atr_percent ou adr_percent"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "experimental EOD",
       "expiration_source": "options_snapshot.chains",
@@ -42741,7 +42741,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -42821,7 +42821,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
@@ -42901,7 +42901,7 @@
         "nenhum pareamento elegível neste vencimento"
       ],
       "fonte": "opcoes_net_br",
-      "coleta": "2026-12-28T22:50:02.342732+00:00",
+      "coleta": "2026-12-28T23:04:09.166280+00:00",
       "tipo_dado": "DADOS REAIS EOD / EXPERIMENTAL",
       "status_dado": "atualizado",
       "conditional_status": "inconclusivo",
