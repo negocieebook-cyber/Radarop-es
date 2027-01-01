@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T20:17:04.033830+00:00",
-  "mode": "intraday",
+  "generated_at": "2027-01-01T01:28:32.524959+00:00",
+  "mode": "premarket",
   "source": "brapi_market_snapshots",
   "tickers": [
     "PETR4",
@@ -77,46 +77,48 @@
       "ativo": "ITUB4",
       "preco_atual": 39.47,
       "direcao_tese": "altista",
-      "regiao_entrada_grafica": "apenas observar",
-      "suporte": 38.69,
+      "regiao_entrada_grafica": "entre 38.11 e 39.47, após confirmação",
+      "suporte": 38.11,
       "resistencia": 50.85,
-      "invalidacao": 38.69,
+      "invalidacao": 38.11,
       "alvo": 50.85,
       "distancia_ate_alvo": 11.38,
-      "risco_grafico": 0.78,
-      "relacao_alvo_risco": 14.5897,
+      "risco_grafico": 1.36,
+      "relacao_alvo_risco": 8.3676,
       "healthbox_usado": {
         "ativo": "ITUB4",
         "preco_atual": 39.47,
         "variacao_diaria_percent": 0.38,
         "range_diario_percent": 0.99,
-        "adr_percent": 2.7903,
-        "atr_percent": 4.0502,
+        "adr_percent": 2.6013,
+        "atr_percent": 3.7432,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.9675,
-        "rvol_classificacao": "normal",
-        "rsi": 36.7456,
-        "rsi_classificacao": "fraco",
+        "rvol": 2.4247,
+        "rvol_classificacao": "muito alto",
+        "rsi": 75.8644,
+        "rsi_classificacao": "sobrecomprado",
         "rsi_200": null,
-        "tendencia": "lateral",
-        "suporte": 38.69,
+        "tendencia": "alta",
+        "suporte": 38.11,
         "resistencia": 50.85,
-        "distancia_suporte_percent": 2.02,
+        "distancia_suporte_percent": 3.57,
         "distancia_resistencia_percent": -22.38,
         "volatilidade_implicita": null,
-        "status_geral": "saudável no cenário mockado",
-        "alertas": [],
+        "status_geral": "atenção",
+        "alertas": [
+          "RSI sobrecomprado no snapshot mockado"
+        ],
         "campos_ausentes": [
           "rsi_200",
           "volatilidade_implicita"
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.842633+00:00"
+        "coleta": "2027-01-01T01:28:20.564513+00:00"
       },
-      "healthbox_score": 69,
-      "rvol": 0.9675,
-      "rsi": 36.7456,
+      "healthbox_score": 64,
+      "rvol": 2.4247,
+      "rsi": 75.8644,
       "bulkowski_usado": {
         "ativo": "ITUB4",
         "pattern_detected": false,
@@ -145,7 +147,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.842633+00:00",
+      "coleta": "2027-01-01T01:28:20.564513+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "interesse_compra",
@@ -162,9 +164,9 @@
       "soft_technical_warnings": [
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 64,
+      "near_setup_score": 63,
       "distance_to_buy_trigger": 28.832,
-      "distance_to_sell_trigger": 1.9762,
+      "distance_to_sell_trigger": 3.4457,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "aguardar gatilho gráfico confirmado"
@@ -388,7 +390,7 @@
             "strategy_name": "bull put spread",
             "manual_validation_status": "procurar_no_book",
             "delta_target": "put vendida 0,15 a 0,30 em módulo",
-            "strike_region": "vender put abaixo do suporte/invalidação (38.69); comprar put abaixo",
+            "strike_region": "vender put abaixo do suporte/invalidação (38.11); comprar put abaixo",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -688,7 +690,7 @@
             "strategy_name": "collar",
             "manual_validation_status": "procurar_no_book",
             "delta_target": "put -0,30 a -0,50 e call 0,20 a 0,35",
-            "strike_region": "put comprada abaixo do suporte (38.69); call vendida acima da resistência (50.85)",
+            "strike_region": "put comprada abaixo do suporte (38.11); call vendida acima da resistência (50.85)",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -2640,7 +2642,7 @@
             "strategy_name": "iron condor",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put e call vendidas 0,15 a 0,30 em módulo",
-            "strike_region": "put vendida abaixo do suporte (38.69); call vendida acima da resistência (50.85); proteções nas pontas",
+            "strike_region": "put vendida abaixo do suporte (38.11); call vendida acima da resistência (50.85); proteções nas pontas",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -2730,7 +2732,7 @@
           "status": "pendente_validacao_opcoes",
           "reason": "regime alta_moderada compatível",
           "delta_target": "put vendida 0,15 a 0,30 em módulo",
-          "strike_region": "vender put abaixo do suporte/invalidação (38.69); comprar put abaixo",
+          "strike_region": "vender put abaixo do suporte/invalidação (38.11); comprar put abaixo",
           "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
           "max_debit_allowed": null,
           "min_credit_required": null,
@@ -2995,13 +2997,13 @@
         "preco_atual": 8.29,
         "variacao_diaria_percent": 2.6,
         "range_diario_percent": 6.22,
-        "adr_percent": 9.9379,
-        "atr_percent": 19.3073,
+        "adr_percent": 9.9208,
+        "atr_percent": 19.7657,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.6404,
-        "rvol_classificacao": "baixo",
-        "rsi": 26.7824,
-        "rsi_classificacao": "sobrevendido",
+        "rvol": 1.0252,
+        "rvol_classificacao": "normal",
+        "rsi": 62.5834,
+        "rsi_classificacao": "forte",
         "rsi_200": null,
         "tendencia": "lateral",
         "suporte": 4.9,
@@ -3009,21 +3011,19 @@
         "distancia_suporte_percent": 69.18,
         "distancia_resistencia_percent": -40.49,
         "volatilidade_implicita": null,
-        "status_geral": "atenção",
-        "alertas": [
-          "RSI sobrevendido no snapshot mockado"
-        ],
+        "status_geral": "saudável no cenário mockado",
+        "alertas": [],
         "campos_ausentes": [
           "rsi_200",
           "volatilidade_implicita"
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:02.309930+00:00"
+        "coleta": "2027-01-01T01:28:25.779757+00:00"
       },
-      "healthbox_score": 54,
-      "rvol": 0.6404,
-      "rsi": 26.7824,
+      "healthbox_score": 79,
+      "rvol": 1.0252,
+      "rsi": 62.5834,
       "bulkowski_usado": {
         "ativo": "MGLU3",
         "pattern_detected": false,
@@ -3052,7 +3052,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:02.309930+00:00",
+      "coleta": "2027-01-01T01:28:25.779757+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "neutra_observar",
@@ -3066,23 +3066,19 @@
       "rejection_reasons": [
         "tendência lateral sem gatilho direcional confirmado"
       ],
-      "missing_confirmations": [
-        "confirmação de volume"
-      ],
+      "missing_confirmations": [],
       "hard_technical_blockers": [],
       "soft_technical_warnings": [
-        "rVol baixo",
-        "falta confirmação de volume",
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 34,
+      "near_setup_score": 46,
       "distance_to_buy_trigger": 68.0338,
       "distance_to_sell_trigger": 40.8926,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
-        "confirmação de volume"
+        "aguardar gatilho gráfico confirmado"
       ],
-      "primary_reason": "rVol baixo",
+      "primary_reason": "Bulkowski inconclusivo",
       "market_regime": "indefinido",
       "strategy_candidates": [
         {
@@ -3138,9 +3134,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -3231,9 +3229,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -3326,9 +3326,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -3420,9 +3422,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -3513,9 +3517,11 @@
             "ganho máximo",
             "zona de risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -3607,9 +3613,11 @@
             "ganho máximo",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -3703,9 +3711,11 @@
             "break-evens",
             "faixa de lucro"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -3799,9 +3809,11 @@
             "perda máxima",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -3895,9 +3907,11 @@
             "perda potencial",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura com risco descoberto rejeitada",
             "catálogo determina rejeição padrão fora de estudo teórico completo",
@@ -3997,9 +4011,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "posse do ativo não confirmada"
@@ -4094,9 +4110,11 @@
             "efeito da volatilidade",
             "plano para vencimento curto"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -4189,9 +4207,11 @@
             "efeito do theta",
             "efeito da volatilidade"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -4285,9 +4305,11 @@
             "break-evens",
             "faixa ideal"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -4384,9 +4406,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -4482,9 +4506,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -4581,9 +4607,10 @@
             "break-even superior",
             "faixa de lucro"
           ],
-          "suitability_score": 14,
+          "suitability_score": 19,
           "status": "rejeitada",
           "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico",
             "suporte e resistência claros"
           ],
           "motivos_contra": [
@@ -4684,9 +4711,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -4780,9 +4809,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -4876,9 +4907,11 @@
             "break-even",
             "retorno sobre risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -4969,9 +5002,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -5061,9 +5096,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -5152,9 +5189,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -5245,9 +5284,11 @@
             "garantia necessária",
             "perda em queda forte"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -5340,9 +5381,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -5435,9 +5478,11 @@
             "perda máxima protegida",
             "impacto no retorno"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -5693,12 +5738,12 @@
         "preco_atual": 54.06,
         "variacao_diaria_percent": -1.42,
         "range_diario_percent": 1.73,
-        "adr_percent": 2.6023,
-        "atr_percent": 3.0186,
+        "adr_percent": 2.4948,
+        "atr_percent": 3.1393,
         "atr_classificacao": "volatilidade normal",
-        "rvol": 0.934,
-        "rvol_classificacao": "normal",
-        "rsi": 93.0743,
+        "rvol": 2.1841,
+        "rvol_classificacao": "muito alto",
+        "rsi": 75.7709,
         "rsi_classificacao": "sobrecomprado",
         "rsi_200": null,
         "tendencia": "alta",
@@ -5718,11 +5763,11 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.615484+00:00"
+        "coleta": "2027-01-01T01:28:19.928616+00:00"
       },
       "healthbox_score": 62,
-      "rvol": 0.934,
-      "rsi": 93.0743,
+      "rvol": 2.1841,
+      "rsi": 75.7709,
       "bulkowski_usado": {
         "ativo": "VALE3",
         "pattern_detected": false,
@@ -5751,7 +5796,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.615484+00:00",
+      "coleta": "2027-01-01T01:28:19.928616+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -8593,7 +8638,7 @@
       "preco_atual": 41.8,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
-      "suporte": 49.4,
+      "suporte": 49.15,
       "resistencia": 59.79,
       "invalidacao": null,
       "alvo": null,
@@ -8605,24 +8650,23 @@
         "preco_atual": 41.8,
         "variacao_diaria_percent": -0.74,
         "range_diario_percent": 1.03,
-        "adr_percent": 2.9347,
-        "atr_percent": 4.298,
+        "adr_percent": 2.8792,
+        "atr_percent": 3.9662,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.9489,
-        "rvol_classificacao": "normal",
-        "rsi": 27.0617,
-        "rsi_classificacao": "sobrevendido",
+        "rvol": 2.0844,
+        "rvol_classificacao": "muito alto",
+        "rsi": 54.3581,
+        "rsi_classificacao": "neutro",
         "rsi_200": null,
         "tendencia": "lateral",
-        "suporte": 49.4,
+        "suporte": 49.15,
         "resistencia": 59.79,
-        "distancia_suporte_percent": -15.38,
+        "distancia_suporte_percent": -14.95,
         "distancia_resistencia_percent": -30.09,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
-          "preço abaixo do suporte MOCK / EXEMPLO",
-          "RSI sobrevendido no snapshot mockado"
+          "preço abaixo do suporte MOCK / EXEMPLO"
         ],
         "campos_ausentes": [
           "rsi_200",
@@ -8630,11 +8674,11 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.417925+00:00"
+        "coleta": "2027-01-01T01:28:18.874749+00:00"
       },
-      "healthbox_score": 56,
-      "rvol": 0.9489,
-      "rsi": 27.0617,
+      "healthbox_score": 71,
+      "rvol": 2.0844,
+      "rsi": 54.3581,
       "bulkowski_usado": {
         "ativo": "PETR4",
         "pattern_detected": false,
@@ -8663,7 +8707,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.417925+00:00",
+      "coleta": "2027-01-01T01:28:18.874749+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -8682,11 +8726,12 @@
         "preço fora da faixa suporte/resistência"
       ],
       "soft_technical_warnings": [
+        "RSI neutro",
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 26,
+      "near_setup_score": 29,
       "distance_to_buy_trigger": 43.0383,
-      "distance_to_sell_trigger": 18.1818,
+      "distance_to_sell_trigger": 17.5837,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "resolver: preço fora da faixa suporte/resistência"
@@ -8747,9 +8792,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -8840,9 +8887,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -8935,9 +8984,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -9029,9 +9080,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -9122,9 +9175,11 @@
             "ganho máximo",
             "zona de risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -9216,9 +9271,11 @@
             "ganho máximo",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -9312,9 +9369,11 @@
             "break-evens",
             "faixa de lucro"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -9408,9 +9467,11 @@
             "perda máxima",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -9504,9 +9565,11 @@
             "perda potencial",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura com risco descoberto rejeitada",
             "catálogo determina rejeição padrão fora de estudo teórico completo",
@@ -9606,9 +9669,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "posse do ativo não confirmada"
@@ -9641,7 +9706,7 @@
             "strategy_name": "collar",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put -0,30 a -0,50 e call 0,20 a 0,35",
-            "strike_region": "put comprada abaixo do suporte (49.4); call vendida acima da resistência (59.79)",
+            "strike_region": "put comprada abaixo do suporte (49.15); call vendida acima da resistência (59.79)",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -9703,9 +9768,11 @@
             "efeito da volatilidade",
             "plano para vencimento curto"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -9798,9 +9865,11 @@
             "efeito do theta",
             "efeito da volatilidade"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -9894,9 +9963,11 @@
             "break-evens",
             "faixa ideal"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -9993,9 +10064,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -10091,9 +10164,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -10190,9 +10265,10 @@
             "break-even superior",
             "faixa de lucro"
           ],
-          "suitability_score": 14,
+          "suitability_score": 19,
           "status": "rejeitada",
           "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico",
             "suporte e resistência claros"
           ],
           "motivos_contra": [
@@ -10231,7 +10307,7 @@
             "strategy_name": "iron condor",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put e call vendidas 0,15 a 0,30 em módulo",
-            "strike_region": "put vendida abaixo do suporte (49.4); call vendida acima da resistência (59.79); proteções nas pontas",
+            "strike_region": "put vendida abaixo do suporte (49.15); call vendida acima da resistência (59.79); proteções nas pontas",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -10293,9 +10369,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -10389,9 +10467,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -10423,7 +10503,7 @@
             "strategy_name": "bull put spread",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put vendida 0,15 a 0,30 em módulo",
-            "strike_region": "vender put abaixo do suporte/invalidação (49.4); comprar put abaixo",
+            "strike_region": "vender put abaixo do suporte/invalidação (49.15); comprar put abaixo",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -10485,9 +10565,11 @@
             "break-even",
             "retorno sobre risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -10578,9 +10660,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -10670,9 +10754,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -10761,9 +10847,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -10794,7 +10882,7 @@
             "strategy_name": "put debit spread",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put comprada 0,45 a 0,60 em módulo; put vendida perto do alvo",
-            "strike_region": "comprar put perto do gatilho; vender put perto do alvo/suporte (49.4)",
+            "strike_region": "comprar put perto do gatilho; vender put perto do alvo/suporte (49.15)",
             "expiration_window": "20 a 45 dias",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -10854,9 +10942,11 @@
             "garantia necessária",
             "perda em queda forte"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -10949,9 +11039,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -11044,9 +11136,11 @@
             "perda máxima protegida",
             "impacto no retorno"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -83093,9 +83187,7 @@
       "preço fora da faixa suporte/resistência": 2,
       "tendência lateral sem gatilho direcional confirmado": 1
     },
-    "top_missing_confirmations": {
-      "confirmação de volume": 1
-    },
+    "top_missing_confirmations": {},
     "near_setups_count": 4,
     "market_regimes": {
       "alta_moderada": 2,
@@ -83115,46 +83207,48 @@
       "ativo": "ITUB4",
       "preco_atual": 39.47,
       "direcao_tese": "altista",
-      "regiao_entrada_grafica": "apenas observar",
-      "suporte": 38.69,
+      "regiao_entrada_grafica": "entre 38.11 e 39.47, após confirmação",
+      "suporte": 38.11,
       "resistencia": 50.85,
-      "invalidacao": 38.69,
+      "invalidacao": 38.11,
       "alvo": 50.85,
       "distancia_ate_alvo": 11.38,
-      "risco_grafico": 0.78,
-      "relacao_alvo_risco": 14.5897,
+      "risco_grafico": 1.36,
+      "relacao_alvo_risco": 8.3676,
       "healthbox_usado": {
         "ativo": "ITUB4",
         "preco_atual": 39.47,
         "variacao_diaria_percent": 0.38,
         "range_diario_percent": 0.99,
-        "adr_percent": 2.7903,
-        "atr_percent": 4.0502,
+        "adr_percent": 2.6013,
+        "atr_percent": 3.7432,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.9675,
-        "rvol_classificacao": "normal",
-        "rsi": 36.7456,
-        "rsi_classificacao": "fraco",
+        "rvol": 2.4247,
+        "rvol_classificacao": "muito alto",
+        "rsi": 75.8644,
+        "rsi_classificacao": "sobrecomprado",
         "rsi_200": null,
-        "tendencia": "lateral",
-        "suporte": 38.69,
+        "tendencia": "alta",
+        "suporte": 38.11,
         "resistencia": 50.85,
-        "distancia_suporte_percent": 2.02,
+        "distancia_suporte_percent": 3.57,
         "distancia_resistencia_percent": -22.38,
         "volatilidade_implicita": null,
-        "status_geral": "saudável no cenário mockado",
-        "alertas": [],
+        "status_geral": "atenção",
+        "alertas": [
+          "RSI sobrecomprado no snapshot mockado"
+        ],
         "campos_ausentes": [
           "rsi_200",
           "volatilidade_implicita"
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.842633+00:00"
+        "coleta": "2027-01-01T01:28:20.564513+00:00"
       },
-      "healthbox_score": 69,
-      "rvol": 0.9675,
-      "rsi": 36.7456,
+      "healthbox_score": 64,
+      "rvol": 2.4247,
+      "rsi": 75.8644,
       "bulkowski_usado": {
         "ativo": "ITUB4",
         "pattern_detected": false,
@@ -83183,7 +83277,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.842633+00:00",
+      "coleta": "2027-01-01T01:28:20.564513+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "interesse_compra",
@@ -83200,9 +83294,9 @@
       "soft_technical_warnings": [
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 64,
+      "near_setup_score": 63,
       "distance_to_buy_trigger": 28.832,
-      "distance_to_sell_trigger": 1.9762,
+      "distance_to_sell_trigger": 3.4457,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "aguardar gatilho gráfico confirmado"
@@ -83426,7 +83520,7 @@
             "strategy_name": "bull put spread",
             "manual_validation_status": "procurar_no_book",
             "delta_target": "put vendida 0,15 a 0,30 em módulo",
-            "strike_region": "vender put abaixo do suporte/invalidação (38.69); comprar put abaixo",
+            "strike_region": "vender put abaixo do suporte/invalidação (38.11); comprar put abaixo",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -83726,7 +83820,7 @@
             "strategy_name": "collar",
             "manual_validation_status": "procurar_no_book",
             "delta_target": "put -0,30 a -0,50 e call 0,20 a 0,35",
-            "strike_region": "put comprada abaixo do suporte (38.69); call vendida acima da resistência (50.85)",
+            "strike_region": "put comprada abaixo do suporte (38.11); call vendida acima da resistência (50.85)",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -85678,7 +85772,7 @@
             "strategy_name": "iron condor",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put e call vendidas 0,15 a 0,30 em módulo",
-            "strike_region": "put vendida abaixo do suporte (38.69); call vendida acima da resistência (50.85); proteções nas pontas",
+            "strike_region": "put vendida abaixo do suporte (38.11); call vendida acima da resistência (50.85); proteções nas pontas",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -85768,7 +85862,7 @@
           "status": "pendente_validacao_opcoes",
           "reason": "regime alta_moderada compatível",
           "delta_target": "put vendida 0,15 a 0,30 em módulo",
-          "strike_region": "vender put abaixo do suporte/invalidação (38.69); comprar put abaixo",
+          "strike_region": "vender put abaixo do suporte/invalidação (38.11); comprar put abaixo",
           "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
           "max_debit_allowed": null,
           "min_credit_required": null,
@@ -86033,12 +86127,12 @@
         "preco_atual": 54.06,
         "variacao_diaria_percent": -1.42,
         "range_diario_percent": 1.73,
-        "adr_percent": 2.6023,
-        "atr_percent": 3.0186,
+        "adr_percent": 2.4948,
+        "atr_percent": 3.1393,
         "atr_classificacao": "volatilidade normal",
-        "rvol": 0.934,
-        "rvol_classificacao": "normal",
-        "rsi": 93.0743,
+        "rvol": 2.1841,
+        "rvol_classificacao": "muito alto",
+        "rsi": 75.7709,
         "rsi_classificacao": "sobrecomprado",
         "rsi_200": null,
         "tendencia": "alta",
@@ -86058,11 +86152,11 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.615484+00:00"
+        "coleta": "2027-01-01T01:28:19.928616+00:00"
       },
       "healthbox_score": 62,
-      "rvol": 0.934,
-      "rsi": 93.0743,
+      "rvol": 2.1841,
+      "rsi": 75.7709,
       "bulkowski_usado": {
         "ativo": "VALE3",
         "pattern_detected": false,
@@ -86091,7 +86185,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.615484+00:00",
+      "coleta": "2027-01-01T01:28:19.928616+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -88945,13 +89039,13 @@
         "preco_atual": 8.29,
         "variacao_diaria_percent": 2.6,
         "range_diario_percent": 6.22,
-        "adr_percent": 9.9379,
-        "atr_percent": 19.3073,
+        "adr_percent": 9.9208,
+        "atr_percent": 19.7657,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.6404,
-        "rvol_classificacao": "baixo",
-        "rsi": 26.7824,
-        "rsi_classificacao": "sobrevendido",
+        "rvol": 1.0252,
+        "rvol_classificacao": "normal",
+        "rsi": 62.5834,
+        "rsi_classificacao": "forte",
         "rsi_200": null,
         "tendencia": "lateral",
         "suporte": 4.9,
@@ -88959,21 +89053,19 @@
         "distancia_suporte_percent": 69.18,
         "distancia_resistencia_percent": -40.49,
         "volatilidade_implicita": null,
-        "status_geral": "atenção",
-        "alertas": [
-          "RSI sobrevendido no snapshot mockado"
-        ],
+        "status_geral": "saudável no cenário mockado",
+        "alertas": [],
         "campos_ausentes": [
           "rsi_200",
           "volatilidade_implicita"
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:02.309930+00:00"
+        "coleta": "2027-01-01T01:28:25.779757+00:00"
       },
-      "healthbox_score": 54,
-      "rvol": 0.6404,
-      "rsi": 26.7824,
+      "healthbox_score": 79,
+      "rvol": 1.0252,
+      "rsi": 62.5834,
       "bulkowski_usado": {
         "ativo": "MGLU3",
         "pattern_detected": false,
@@ -89002,7 +89094,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:02.309930+00:00",
+      "coleta": "2027-01-01T01:28:25.779757+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "neutra_observar",
@@ -89016,23 +89108,19 @@
       "rejection_reasons": [
         "tendência lateral sem gatilho direcional confirmado"
       ],
-      "missing_confirmations": [
-        "confirmação de volume"
-      ],
+      "missing_confirmations": [],
       "hard_technical_blockers": [],
       "soft_technical_warnings": [
-        "rVol baixo",
-        "falta confirmação de volume",
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 34,
+      "near_setup_score": 46,
       "distance_to_buy_trigger": 68.0338,
       "distance_to_sell_trigger": 40.8926,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
-        "confirmação de volume"
+        "aguardar gatilho gráfico confirmado"
       ],
-      "primary_reason": "rVol baixo",
+      "primary_reason": "Bulkowski inconclusivo",
       "market_regime": "indefinido",
       "strategy_candidates": [
         {
@@ -89088,9 +89176,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -89181,9 +89271,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -89276,9 +89368,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -89370,9 +89464,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -89463,9 +89559,11 @@
             "ganho máximo",
             "zona de risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -89557,9 +89655,11 @@
             "ganho máximo",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -89653,9 +89753,11 @@
             "break-evens",
             "faixa de lucro"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -89749,9 +89851,11 @@
             "perda máxima",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -89845,9 +89949,11 @@
             "perda potencial",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura com risco descoberto rejeitada",
             "catálogo determina rejeição padrão fora de estudo teórico completo",
@@ -89947,9 +90053,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "posse do ativo não confirmada"
@@ -90044,9 +90152,11 @@
             "efeito da volatilidade",
             "plano para vencimento curto"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -90139,9 +90249,11 @@
             "efeito do theta",
             "efeito da volatilidade"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -90235,9 +90347,11 @@
             "break-evens",
             "faixa ideal"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -90334,9 +90448,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -90432,9 +90548,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -90531,9 +90649,10 @@
             "break-even superior",
             "faixa de lucro"
           ],
-          "suitability_score": 14,
+          "suitability_score": 19,
           "status": "rejeitada",
           "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico",
             "suporte e resistência claros"
           ],
           "motivos_contra": [
@@ -90634,9 +90753,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -90730,9 +90851,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -90826,9 +90949,11 @@
             "break-even",
             "retorno sobre risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -90919,9 +91044,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -91011,9 +91138,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -91102,9 +91231,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -91195,9 +91326,11 @@
             "garantia necessária",
             "perda em queda forte"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -91290,9 +91423,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -91385,9 +91520,11 @@
             "perda máxima protegida",
             "impacto no retorno"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -91631,7 +91768,7 @@
       "preco_atual": 41.8,
       "direcao_tese": "neutra",
       "regiao_entrada_grafica": "apenas observar",
-      "suporte": 49.4,
+      "suporte": 49.15,
       "resistencia": 59.79,
       "invalidacao": null,
       "alvo": null,
@@ -91643,24 +91780,23 @@
         "preco_atual": 41.8,
         "variacao_diaria_percent": -0.74,
         "range_diario_percent": 1.03,
-        "adr_percent": 2.9347,
-        "atr_percent": 4.298,
+        "adr_percent": 2.8792,
+        "atr_percent": 3.9662,
         "atr_classificacao": "volatilidade alta",
-        "rvol": 0.9489,
-        "rvol_classificacao": "normal",
-        "rsi": 27.0617,
-        "rsi_classificacao": "sobrevendido",
+        "rvol": 2.0844,
+        "rvol_classificacao": "muito alto",
+        "rsi": 54.3581,
+        "rsi_classificacao": "neutro",
         "rsi_200": null,
         "tendencia": "lateral",
-        "suporte": 49.4,
+        "suporte": 49.15,
         "resistencia": 59.79,
-        "distancia_suporte_percent": -15.38,
+        "distancia_suporte_percent": -14.95,
         "distancia_resistencia_percent": -30.09,
         "volatilidade_implicita": null,
         "status_geral": "atenção: suporte perdido",
         "alertas": [
-          "preço abaixo do suporte MOCK / EXEMPLO",
-          "RSI sobrevendido no snapshot mockado"
+          "preço abaixo do suporte MOCK / EXEMPLO"
         ],
         "campos_ausentes": [
           "rsi_200",
@@ -91668,11 +91804,11 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2026-12-31T20:17:00.417925+00:00"
+        "coleta": "2027-01-01T01:28:18.874749+00:00"
       },
-      "healthbox_score": 56,
-      "rvol": 0.9489,
-      "rsi": 27.0617,
+      "healthbox_score": 71,
+      "rvol": 2.0844,
+      "rsi": 54.3581,
       "bulkowski_usado": {
         "ativo": "PETR4",
         "pattern_detected": false,
@@ -91701,7 +91837,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2026-12-31T20:17:00.417925+00:00",
+      "coleta": "2027-01-01T01:28:18.874749+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -91720,11 +91856,12 @@
         "preço fora da faixa suporte/resistência"
       ],
       "soft_technical_warnings": [
+        "RSI neutro",
         "Bulkowski inconclusivo"
       ],
-      "near_setup_score": 26,
+      "near_setup_score": 29,
       "distance_to_buy_trigger": 43.0383,
-      "distance_to_sell_trigger": 18.1818,
+      "distance_to_sell_trigger": 17.5837,
       "direcao_provavel": "altista",
       "what_needs_to_happen": [
         "resolver: preço fora da faixa suporte/resistência"
@@ -91785,9 +91922,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -91878,9 +92017,11 @@
             "ganho potencial",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -91973,9 +92114,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -92067,9 +92210,11 @@
             "ponto de maior ganho",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -92160,9 +92305,11 @@
             "ganho máximo",
             "zona de risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -92254,9 +92401,11 @@
             "ganho máximo",
             "break-evens"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -92350,9 +92499,11 @@
             "break-evens",
             "faixa de lucro"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -92446,9 +92597,11 @@
             "perda máxima",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -92542,9 +92695,11 @@
             "perda potencial",
             "risco de exercício"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura com risco descoberto rejeitada",
             "catálogo determina rejeição padrão fora de estudo teórico completo",
@@ -92644,9 +92799,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "posse do ativo não confirmada"
@@ -92679,7 +92836,7 @@
             "strategy_name": "collar",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put -0,30 a -0,50 e call 0,20 a 0,35",
-            "strike_region": "put comprada abaixo do suporte (49.4); call vendida acima da resistência (59.79)",
+            "strike_region": "put comprada abaixo do suporte (49.15); call vendida acima da resistência (59.79)",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -92741,9 +92898,11 @@
             "efeito da volatilidade",
             "plano para vencimento curto"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -92836,9 +92995,11 @@
             "efeito do theta",
             "efeito da volatilidade"
           ],
-          "suitability_score": 16,
+          "suitability_score": 21,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -92932,9 +93093,11 @@
             "break-evens",
             "faixa ideal"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida",
             "caixa necessário não confirmado"
@@ -93031,9 +93194,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -93129,9 +93294,11 @@
             "break-even inferior",
             "movimento necessário"
           ],
-          "suitability_score": 15,
+          "suitability_score": 20,
           "status": "rejeitada",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "estrutura complexa rejeitada com tese indefinida"
           ],
@@ -93228,9 +93395,10 @@
             "break-even superior",
             "faixa de lucro"
           ],
-          "suitability_score": 14,
+          "suitability_score": 19,
           "status": "rejeitada",
           "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico",
             "suporte e resistência claros"
           ],
           "motivos_contra": [
@@ -93269,7 +93437,7 @@
             "strategy_name": "iron condor",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put e call vendidas 0,15 a 0,30 em módulo",
-            "strike_region": "put vendida abaixo do suporte (49.4); call vendida acima da resistência (59.79); proteções nas pontas",
+            "strike_region": "put vendida abaixo do suporte (49.15); call vendida acima da resistência (59.79); proteções nas pontas",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -93331,9 +93499,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -93427,9 +93597,11 @@
             "break-even",
             "margem"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -93461,7 +93633,7 @@
             "strategy_name": "bull put spread",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put vendida 0,15 a 0,30 em módulo",
-            "strike_region": "vender put abaixo do suporte/invalidação (49.4); comprar put abaixo",
+            "strike_region": "vender put abaixo do suporte/invalidação (49.15); comprar put abaixo",
             "expiration_window": "15 a 45 dias, sujeito à validação da cadeia",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -93523,9 +93695,11 @@
             "break-even",
             "retorno sobre risco"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -93616,9 +93790,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -93708,9 +93884,11 @@
             "theta",
             "delta"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -93799,9 +93977,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 18,
+          "suitability_score": 23,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "regime atual não favorece a estratégia"
           ],
@@ -93832,7 +94012,7 @@
             "strategy_name": "put debit spread",
             "manual_validation_status": "nao_aplicavel",
             "delta_target": "put comprada 0,45 a 0,60 em módulo; put vendida perto do alvo",
-            "strike_region": "comprar put perto do gatilho; vender put perto do alvo/suporte (49.4)",
+            "strike_region": "comprar put perto do gatilho; vender put perto do alvo/suporte (49.15)",
             "expiration_window": "20 a 45 dias",
             "max_debit_allowed": null,
             "min_credit_required": null,
@@ -93892,9 +94072,11 @@
             "garantia necessária",
             "perda em queda forte"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "caixa necessário não confirmado",
             "regime atual não favorece a estratégia"
@@ -93987,9 +94169,11 @@
             "ganho máximo",
             "break-even"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -94082,9 +94266,11 @@
             "perda máxima protegida",
             "impacto no retorno"
           ],
-          "suitability_score": 17,
+          "suitability_score": 22,
           "status": "nao_aplicavel",
-          "motivos_favoraveis": [],
+          "motivos_favoraveis": [
+            "Healthbox não bloqueia o estudo gráfico"
+          ],
           "motivos_contra": [
             "posse do ativo não confirmada",
             "regime atual não favorece a estratégia"
@@ -94324,6 +94510,6 @@
       "practical_objective_warning": "Aguardar dados, regime e gatilho mais claros; nenhuma operação foi aprovada."
     }
   ],
-  "data_frequency": "intraday",
+  "data_frequency": "premarket",
   "aviso": "Teses gráficas não são ordens. Sem cadeia real, validar opção manualmente no book/corretora."
 }
