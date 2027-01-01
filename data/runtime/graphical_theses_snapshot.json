@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T01:28:32.524959+00:00",
+  "generated_at": "2027-01-01T01:57:52.351508+00:00",
   "mode": "premarket",
   "source": "brapi_market_snapshots",
   "tickers": [
@@ -114,7 +114,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:20.564513+00:00"
+        "coleta": "2027-01-01T01:57:50.014068+00:00"
       },
       "healthbox_score": 64,
       "rvol": 2.4247,
@@ -147,7 +147,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:20.564513+00:00",
+      "coleta": "2027-01-01T01:57:50.014068+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "interesse_compra",
@@ -3019,7 +3019,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:25.779757+00:00"
+        "coleta": "2027-01-01T01:57:50.999665+00:00"
       },
       "healthbox_score": 79,
       "rvol": 1.0252,
@@ -3052,7 +3052,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:25.779757+00:00",
+      "coleta": "2027-01-01T01:57:50.999665+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "neutra_observar",
@@ -5763,7 +5763,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:19.928616+00:00"
+        "coleta": "2027-01-01T01:57:49.927120+00:00"
       },
       "healthbox_score": 62,
       "rvol": 2.1841,
@@ -5796,7 +5796,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:19.928616+00:00",
+      "coleta": "2027-01-01T01:57:49.927120+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -8674,7 +8674,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:18.874749+00:00"
+        "coleta": "2027-01-01T01:57:49.758716+00:00"
       },
       "healthbox_score": 71,
       "rvol": 2.0844,
@@ -8707,7 +8707,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:18.874749+00:00",
+      "coleta": "2027-01-01T01:57:49.758716+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -83244,7 +83244,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:20.564513+00:00"
+        "coleta": "2027-01-01T01:57:50.014068+00:00"
       },
       "healthbox_score": 64,
       "rvol": 2.4247,
@@ -83277,7 +83277,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:20.564513+00:00",
+      "coleta": "2027-01-01T01:57:50.014068+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "interesse_compra",
@@ -86152,7 +86152,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:19.928616+00:00"
+        "coleta": "2027-01-01T01:57:49.927120+00:00"
       },
       "healthbox_score": 62,
       "rvol": 2.1841,
@@ -86185,7 +86185,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:19.928616+00:00",
+      "coleta": "2027-01-01T01:57:49.927120+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
@@ -89061,7 +89061,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:25.779757+00:00"
+        "coleta": "2027-01-01T01:57:50.999665+00:00"
       },
       "healthbox_score": 79,
       "rvol": 1.0252,
@@ -89094,7 +89094,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:25.779757+00:00",
+      "coleta": "2027-01-01T01:57:50.999665+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "neutra_observar",
@@ -91804,7 +91804,7 @@
         ],
         "fonte": "brapi",
         "tipo_dado": "coletado/calculado",
-        "coleta": "2027-01-01T01:28:18.874749+00:00"
+        "coleta": "2027-01-01T01:57:49.758716+00:00"
       },
       "healthbox_score": 71,
       "rvol": 2.0844,
@@ -91837,7 +91837,7 @@
       "opcao_validacao": "cadeia_disponivel_validacao_pendente",
       "aviso": "Sem cadeia real, validar opção manualmente no book/corretora.",
       "fonte": "brapi",
-      "coleta": "2027-01-01T01:28:18.874749+00:00",
+      "coleta": "2027-01-01T01:57:49.758716+00:00",
       "tipo_dado": "coletado/calculado",
       "data_frequency": "EOD",
       "status": "evitar",
